@@ -21,32 +21,51 @@ This project implements a secure, cross-platform architecture bridging two isola
 * **Back-End Enterprise Database Engine:** Power-driven by Oracle 21c Express Edition running natively on the Windows Host Machine.
 * **Network Interconnect Interface:** Bound securely to static socket address 192.168.100.29:1521/XE.
 * **Security Configuration:** Network boundaries and port communication blocks were bypassed by provisioning custom inbound firewall rules on Port 1521.
+<img width="1280" height="800" alt="VirtualBox_ubuntu_16_05_2026_12_00_08" src="https://github.com/user-attachments/assets/d6a15c00-b7ce-4fda-9868-502224814e06" />
+
+<img width="1280" height="800" alt="VirtualBox_ubuntu_16_05_2026_12_01_18" src="https://github.com/user-attachments/assets/867c86c0-fc9c-4a83-ac98-5c874a575676" />
+
+<img width="1280" height="800" alt="VirtualBox_ubuntu_16_05_2026_12_01_47" src="https://github.com/user-attachments/assets/cc77aea5-73c2-4f68-b697-42816c798530" />
+
+<img width="1280" height="800" alt="VirtualBox_ubuntu_16_05_2026_12_13_51" src="https://github.com/user-attachments/assets/d602edaf-db8c-4032-b0eb-be2864677b9b" />
+
+<img width="1280" height="800" alt="VirtualBox_ubuntu_16_05_2026_12_59_17" src="https://github.com/user-attachments/assets/e23b1db2-81c5-4cbd-aacd-7365d099dde6" />
 
 ---
-<img width="1280" height="800" alt="VirtualBox_ubuntu_16_05_2026_13_02_22" src="https://github.com/user-attachments/assets/d65c94f8-f3f7-484b-936d-2761c917f2f3" />
-<img width="1280" height="800" alt="VirtualBox_ubuntu_16_05_2026_13_02_14" src="https://github.com/user-attachments/assets/17bcff05-c4fc-4511-b078-572584f6b07d" />
-<img width="1280" height="800" alt="VirtualBox_ubuntu_16_05_2026_13_01_59" src="https://github.com/user-attachments/assets/cace7d21-11c0-4cef-ab1c-6407f7fc22a0" />
-<img width="1280" height="800" alt="VirtualBox_ubuntu_16_05_2026_13_01_50" src="https://github.com/user-attachments/assets/9e15dd6f-f67f-4d8c-89f2-07dcd3509218" />
-<img width="1280" height="800" alt="VirtualBox_ubuntu_16_05_2026_13_01_40" src="https://github.com/user-attachments/assets/b7adda39-294e-43fd-b2c3-95029f5d2ef7" />
-<img width="1280" height="800" alt="VirtualBox_ubuntu_16_05_2026_13_01_32" src="https://github.com/user-attachments/assets/340101eb-c2a0-4c22-ba3d-0853665d04b2" />
-<img width="1280" height="800" alt="VirtualBox_ubuntu_16_05_2026_13_01_23" src="https://github.com/user-attachments/assets/248a493f-9ee5-47e2-b1d0-565d1bbe1efa" />
-<img width="1280" height="800" alt="VirtualBox_ubuntu_16_05_2026_13_01_16" src="https://github.com/user-attachments/assets/dc494a32-daca-411c-8298-b538b9c72d67" />
-<img width="1280" height="800" alt="VirtualBox_ubuntu_16_05_2026_13_01_09" src="https://github.com/user-attachments/assets/fb9a7ed9-91f8-4a44-ab0b-80d58285fa17" />
-<img width="1280" height="800" alt="VirtualBox_ubuntu_16_05_2026_13_01_01" src="https://github.com/user-attachments/assets/fefc7a1b-ed2a-4b28-bf09-0d4356759d5c" />
-<img width="1280" height="800" alt="VirtualBox_ubuntu_16_05_2026_13_00_51" src="https://github.com/user-attachments/assets/d9f18afc-7cbb-467f-a081-19ec5c412959" />
-<img width="1280" height="800" alt="VirtualBox_ubuntu_16_05_2026_13_00_29" src="https://github.com/user-attachments/assets/baf54d5c-6e8c-4cee-b97a-54274d5ed838" />
-<img width="1280" height="800" alt="VirtualBox_ubuntu_16_05_2026_13_00_22" src="https://github.com/user-attachments/assets/c6e0498a-50b6-4152-a3cd-66213889a70b" />
-<img width="1280" height="800" alt="VirtualBox_ubuntu_16_05_2026_13_00_13" src="https://github.com/user-attachments/assets/e0f5e4b7-1cb1-4937-8121-c8602a6a65a1" />
-<img width="1280" height="800" alt="VirtualBox_ubuntu_16_05_2026_13_00_02" src="https://github.com/user-attachments/assets/ba8d1207-260c-435a-9884-1d36b43f35b4" />
-<img width="1280" height="800" alt="VirtualBox_ubuntu_16_05_2026_12_59_42" src="https://github.com/user-attachments/assets/c8fb2613-c9a4-4935-9d01-640eabba20fd" />
-<img width="1280" height="800" alt="VirtualBox_ubuntu_16_05_2026_12_59_32" src="https://github.com/user-attachments/assets/dfb568f0-28aa-4c6e-ab18-9b5008ee459f" />
-<img width="1280" height="800" alt="VirtualBox_ubuntu_16_05_2026_12_59_17" src="https://github.com/user-attachments/assets/590fb23c-94fa-4ac3-bba2-2713d46ba76d" />
-<img width="1280" height="800" alt="VirtualBox_ubuntu_16_05_2026_12_32_51" src="https://github.com/user-attachments/assets/7cb21a63-5b61-4836-89a2-89689922cd92" />
-<img width="1280" height="800" alt="VirtualBox_ubuntu_16_05_2026_12_19_37" src="https://github.com/user-attachments/assets/5f8e4d4f-4913-4af3-a56f-05e6c3e659a4" />
-<img width="1280" height="800" alt="VirtualBox_ubuntu_16_05_2026_12_13_51" src="https://github.com/user-attachments/assets/f005cb08-f584-4b10-b4b9-c952887fa159" />
-<img width="1280" height="800" alt="VirtualBox_ubuntu_16_05_2026_12_01_47" src="https://github.com/user-attachments/assets/8cd57f35-bbdc-4ef6-8d51-3532676dd81f" />
-<img width="1280" height="800" alt="VirtualBox_ubuntu_16_05_2026_12_01_18" src="https://github.com/user-attachments/assets/da1272d6-8689-47ab-b48e-4eacfdc987c5" />
-<img width="1280" height="800" alt="VirtualBox_ubuntu_16_05_2026_12_00_08" src="https://github.com/user-attachments/assets/d8929a80-0072-4c73-97fd-88febb8d7cfa" />
+<img width="1280" height="800" alt="VirtualBox_ubuntu_16_05_2026_12_59_32" src="https://github.com/user-attachments/assets/a3ba927b-abc0-49cc-b51d-ecca8a8e5aa9" />
+
+<img width="1280" height="800" alt="VirtualBox_ubuntu_16_05_2026_12_59_42" src="https://github.com/user-attachments/assets/fae063f7-8e42-4be2-849f-22b40367dd1f" />
+
+<img width="1280" height="800" alt="VirtualBox_ubuntu_16_05_2026_13_00_02" src="https://github.com/user-attachments/assets/0ffe9757-489c-46de-af93-02fcf4198832" />
+
+<img width="1280" height="800" alt="VirtualBox_ubuntu_16_05_2026_13_00_13" src="https://github.com/user-attachments/assets/1872cde5-48d3-4ef5-945e-e2061876217f" />
+
+<img width="1280" height="800" alt="VirtualBox_ubuntu_16_05_2026_13_00_22" src="https://github.com/user-attachments/assets/4b0639b5-9a95-46d5-90eb-3576ea4e5c8b" />
+
+<img width="1317" height="533" alt="Screenshot 2026-05-16 120616" src="https://github.com/user-attachments/assets/c2bf43b4-59a0-4252-a42e-ea2afee6172a" />
+
+<img width="1364" height="670" alt="Screenshot 2026-05-16 120914" src="https://github.com/user-attachments/assets/387aebf3-1a85-432c-bf8d-91fd1fbf7d35" />
+
+<img width="693" height="529" alt="Screenshot 2026-05-16 121055" src="https://github.com/user-attachments/assets/e48eb8f5-feec-4f8e-9220-83a17bae79ad" />
+
+<img width="1348" height="698" alt="Screenshot 2026-05-16 121617" src="https://github.com/user-attachments/assets/22a9b6b9-f6a0-4e71-8614-554bc96a6a9f" />
+
+<img width="1153" height="386" alt="Screenshot 2026-05-16 121717" src="https://github.com/user-attachments/assets/e8383fcd-ce28-49b4-8ee3-2953203085f5" />
+
+<img width="770" height="187" alt="Screenshot 2026-05-16 121953" src="https://github.com/user-attachments/assets/bac260fd-3d4e-4286-878f-3813fdca4e65" />
+
+<img width="1365" height="712" alt="Screenshot 2026-05-16 124649" src="https://github.com/user-attachments/assets/115387e9-dd73-42bb-952b-5001a39cd141" />
+
+<img width="837" height="336" alt="Screenshot 2026-05-16 124700" src="https://github.com/user-attachments/assets/94ba6191-18e7-4230-806b-dce9ab5fbe31" />
+
+<img width="713" height="187" alt="Screenshot 2026-05-16 124705" src="https://github.com/user-attachments/assets/ca71bedd-107f-4f9d-bed8-bee11b6358d7" />
+
+<img width="743" height="225" alt="Screenshot 2026-05-16 124716" src="https://github.com/user-attachments/assets/1fe2a03e-9de1-4343-9450-2b4f6f2a405e" />
+
+<img width="563" height="168" alt="Screenshot 2026-05-16 124748" src="https://github.com/user-attachments/assets/912ca497-1230-4ab4-ad5c-3688bbbfa8b8" />
+
+<img width="861" height="203" alt="Screenshot 2026-05-16 124758" src="https://github.com/user-attachments/assets/f2ef554d-9950-4771-bb35-d6bb3570c573" />
+
 
 
 ## 📊 Relational Database Design Architecture
@@ -104,20 +123,22 @@ To validate system reliability under unexpected user actions, strict input verif
 * Test Case 1 (Login Portal): Valid credential configurations successfully bypass the secure boundary to initialize the primary application workspace.
 * Test Case 2 (Over-Request Billing): Checkout counts larger than shelf balances instantly reject master data insertions, rolling back the execution sequence.
 * Test Case 3 (Relational Integrity): Primary key and foreign key violations (such as duplicating existing IDs or inputting unmapped supplier tokens) are captured cleanly, throwing error dialogues instead of crashing the database.
-* <img width="1280" height="800" alt="VirtualBox_ubuntu_16_05_2026_13_07_18" src="https://github.com/user-attachments/assets/2937a3cf-1243-4a03-b454-97e9b6f3b33f" />
-<img width="1280" height="800" alt="VirtualBox_ubuntu_16_05_2026_13_07_05" src="https://github.com/user-attachments/assets/e8017c75-647f-4848-96a6-b590a62f2fc0" />
-<img width="1280" height="800" alt="VirtualBox_ubuntu_16_05_2026_13_06_29" src="https://github.com/user-attachments/assets/5a950b18-6047-4b43-b861-3a635eaf5b19" />
-<img width="1280" height="800" alt="VirtualBox_ubuntu_16_05_2026_13_06_17" src="https://github.com/user-attachments/assets/04ee3744-9e21-457a-adb2-60ee7ac2db57" />
-<img width="1280" height="800" alt="VirtualBox_ubuntu_16_05_2026_13_05_37" src="https://github.com/user-attachments/assets/f49d9a95-5edb-42f7-89f4-b5c7ac1c2e10" />
-<img width="1280" height="800" alt="VirtualBox_ubuntu_16_05_2026_13_04_10" src="https://github.com/user-attachments/assets/6a4b76bd-da66-4978-9a53-28c96fa5eb37" />
-<img width="1280" height="800" alt="VirtualBox_ubuntu_16_05_2026_13_03_16" src="https://github.com/user-attachments/assets/0974cb60-c71c-4439-a9e6-5950dafe0188" />
-<img width="1280" height="800" alt="VirtualBox_ubuntu_16_05_2026_13_02_50" src="https://github.com/user-attachments/assets/39dc39f0-24ed-4355-bfaa-567da8d202a9" />
 
+<img width="1280" height="800" alt="VirtualBox_ubuntu_16_05_2026_13_02_50" src="https://github.com/user-attachments/assets/5a6f1a2c-f4f3-48ab-babe-e0e95b9fb100" />
 
+<img width="1280" height="800" alt="VirtualBox_ubuntu_16_05_2026_13_03_16" src="https://github.com/user-attachments/assets/88e2c3fa-d3d5-4bf2-b6fd-ebf0331fb87d" />
 
+<img width="1280" height="800" alt="VirtualBox_ubuntu_16_05_2026_13_04_10" src="https://github.com/user-attachments/assets/4dcee6e7-8f0f-4530-a843-bbe33b40ca8c" />
 
+<img width="1280" height="800" alt="VirtualBox_ubuntu_16_05_2026_13_05_37" src="https://github.com/user-attachments/assets/3da09af8-6e78-4712-9915-4127361ff87b" />
 
----
+<img width="1280" height="800" alt="VirtualBox_ubuntu_16_05_2026_13_06_17" src="https://github.com/user-attachments/assets/97e4f8c4-1393-48c4-8868-1263e2f3b667" />
+
+<img width="1280" height="800" alt="VirtualBox_ubuntu_16_05_2026_13_06_29" src="https://github.com/user-attachments/assets/33a04074-abbc-4333-8942-60177ae04aaa" />
+
+<img width="1280" height="800" alt="VirtualBox_ubuntu_16_05_2026_13_07_05" src="https://github.com/user-attachments/assets/83922b9e-027b-4565-98a4-8122f30d3883" />
+
+<img width="1280" height="800" alt="VirtualBox_ubuntu_16_05_2026_13_07_18" src="https://github.com/user-attachments/assets/d7051709-7079-4a93-837a-46af2eeb39c2" />
 
 ## 👥 Project by 
 
